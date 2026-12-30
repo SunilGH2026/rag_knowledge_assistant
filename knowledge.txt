@@ -1,0 +1,4 @@
+Sample HR policy (fictional demonstration only)
+Employees receive 24 days of annual leave each year. Leave requests require approval from the reporting manager.
+Employees may work remotely up to two days per week with manager approval.
+Expense claims must be submitted within 30 days of purchase.
